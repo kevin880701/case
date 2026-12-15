@@ -1,5 +1,65 @@
 const PROJECTS = [
     {
+        title: "中西醫智慧巡診平台",
+        slug: "tcm-smart-patrol",
+        description: "為醫療巡診服務打造的智慧管理平台，整合診單排程、醫師交通調度、任務狀態追蹤與通知機制，實現巡診作業數位化與自動化。",
+        logo: "/images/tcm-smart-patrol-logo.png",
+        linkText: "查看專案",
+        link: "",
+        descriptions: [
+            "中西醫智慧巡診平台是一套整合醫療巡診與外勤調度的管理系統，提供診所、人員、醫師、診單及行事曆等管理功能，並串接第三方叫車服務，將巡診排程、交通安排與任務執行整合至單一平台。",
+            "我負責從需求分析、系統架構設計、前後端開發至正式上線的完整開發流程。系統採用 Go 建構後端服務、React 與 TypeScript 開發管理平台，並使用 PostgreSQL 進行資料管理，整合 LINE 登入、第三方叫車 API、任務狀態同步及自動化通知機制。",
+            "在部署與維運方面，採用 Docker Compose 進行容器化部署，使用 Nginx 作為反向代理，並透過 GitHub Actions 建立 CI/CD 自動化流程，於 Azure 雲端環境完成正式部署、資料庫遷移及系統維運。"
+        ],
+        features: [
+            "Go 後端 RESTful API 開發",
+            "React / TypeScript 管理平台",
+            "PostgreSQL 資料庫設計",
+            "LINE 登入與第三方服務整合",
+            "診單排程與交通調度",
+            "任務狀態同步與自動化通知",
+            "Docker 容器化部署",
+            "GitHub Actions CI/CD 自動化",
+            "Azure 雲端基礎架構與維運"
+        ],
+        achievements: [
+            "完成從需求分析至正式上線的完整系統交付",
+            "建立醫療巡診與交通調度整合平台",
+            "實現診單排程、叫車及任務通知自動化",
+            "建立可持續維護與擴充的全端系統架構",
+            "建立完整的雲端部署與自動化維運流程"
+        ],
+        media: {
+            images: [
+                {
+                    src: "/images/tcm-smart-patrol-login.png",
+                    caption: "LINE 登入與系統入口"
+                },
+                {
+                    src: "/images/tcm-smart-patrol-patient-home.png",
+                    caption: "民眾端首頁：最近診單與活動概覽"
+                },
+                {
+                    src: "/images/tcm-smart-patrol-staff-home.png",
+                    caption: "醫護端首頁：診單與獨立叫車概覽"
+                },
+                {
+                    src: "/images/tcm-smart-patrol-dispatch.png",
+                    caption: "第三方派車設定：上車地點與時間"
+                },
+                {
+                    src: "/images/tcm-smart-patrol-director-order.png",
+                    caption: "院長端：建立診單、指派醫師與叫車"
+                },
+                {
+                    src: "/images/tcm-smart-patrol-admin-home.png",
+                    caption: "管理員端首頁：診單與 LINE 通知概覽"
+                }
+            ],
+            videos: []
+        }
+    },
+    {
         // 基本資訊
         title: "Dental Guard 口腔衛教系統",
         slug: "dental-guard",
@@ -222,53 +282,6 @@ const PROJECTS = [
                 {
                     src: "/images/fda-sign.png",
                     caption: "廠商會同人員簽章，實現無紙化電子簽名"
-                }
-            ],
-            videos: []
-        }
-    },
-    {
-        title: "Android 行為側錄系統",
-        slug: "packet-recorder",
-        description: "與警政署合作，使用 Kotlin 開發 Android App，實現網路封包側錄、UI 操作行為紀錄等關鍵資安功能。",
-        logo: "/images/packet-recorder-logo.png",
-        linkText: "查看專案",
-        link: "https://www.notion.so/210df9661292807cb615e24e74c2620e?pvs=21",
-
-        descriptions: [
-            "此專案與警政署合作開發，旨在提供關鍵的資安監控功能。系統能夠記錄 Android 設備上的網路封包傳輸與使用者操作行為，協助進行數位鑑識與安全分析。",
-            "技術實現包括底層網路封包擷取、UI 操作事件記錄、系統行為分析等功能。所有資料都經過加密處理，確保符合政府資安標準。系統採用 Kotlin 原生開發。"
-        ],
-
-        features: [
-            "網路封包側錄",
-            "UI 操作行為記錄",
-            "資安監控功能",
-            "Kotlin 原生開發"
-        ],
-
-        achievements: [
-            "與警政署成功合作",
-            "提供關鍵資安監控功能",
-        ],
-
-        media: {
-            images: [
-                {
-                    src: "/images/packet-recorder-home.png",
-                    caption: "主畫面顯示即時網路封包紀錄"
-                },
-                {
-                    src: "/images/packet-recorder-choose-app.png",
-                    caption: "可選擇要進行側錄的目標應用程式"
-                },
-                {
-                    src: "/images/packet-recorder-connection-detail.png",
-                    caption: "顯示特定連線的詳細資訊，如協議、來源和目的地IP"
-                },
-                {
-                    src: "/images/packet-recorder-video.png",
-                    caption: "同步側錄使用者操作行為的影片（畫面已打碼）"
                 }
             ],
             videos: []

@@ -25,7 +25,7 @@ const Skills = () => {
 
 	return (
 		<div className="skills-container">
-			<div className="skills-title">專業技能（Skills）</div>
+			<div className="skills-title">專業技能</div>
 			<div className="skills-content">
 				{mySkills.map((skillGroup, index) => (
 					<div className="skill-category" key={index}>
