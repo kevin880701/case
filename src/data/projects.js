@@ -60,6 +60,124 @@ const PROJECTS = [
         }
     },
     {
+        title: "母語也會通",
+        slug: "taiwan-talk",
+        description: "榮獲 2026 聯發科「智在家鄉」潛力先鋒獎。以遊戲化學習路徑推動台語文化傳承，整合發音練習、臺羅拼音訓練與好友對戰等功能。",
+        logo: "/images/taiwan-talk-logo.png",
+        linkText: "查看專案",
+        link: "",
+        descriptions: [
+            "母語也會通是一套以台語文化傳承為核心理念的語言學習系統，採用遊戲化的關卡設計，讓使用者能夠系統化地學習台語漢字、臺羅拼音與日常會話。",
+            "系統整合多元學習模式，包含跟著朗讀的口說練習、臺羅拼音選字題、漢字翻譯題，以及好友即時對戰模式，透過競技元素提升學習動力。點擊單字可即時查看漢字、羅馬拼音與詞性解釋，降低學習門檻。",
+            "此專案榮獲 2026 年聯發科技「智在家鄉」競賽潛力先鋒獎，肯定了台語數位化學習的社會影響力與技術創新。"
+        ],
+        features: [
+            "遊戲化學習路徑設計",
+            "台語發音口說練習，透過訓練 AI 語音辨識進行分析",
+            "臺羅拼音互動訓練",
+            "好友即時對戰模式",
+            "單字詳解（漢字 / 羅馬拼音 / 詞性）",
+            "每日任務與連勝獎勵機制"
+        ],
+        achievements: [
+            "榮獲 2026 聯發科「智在家鄉」競賽潛力先鋒獎",
+            "以遊戲化設計推動台語文化數位傳承",
+            "整合語音辨識與臺羅拼音系統實現沉浸式學習體驗"
+        ],
+        media: {
+            images: [
+                {
+                    src: "/images/taiwan-talk-home.png",
+                    caption: "學習地圖主頁，以關卡路徑呈現學習進度"
+                },
+                {
+                    src: "/images/taiwan-talk-pronounce.png",
+                    caption: "臺羅拼音練習頁面，依唇音、舌音等分類學習"
+                },
+                {
+                    src: "/images/taiwan-talk-game.png",
+                    caption: "口說練習，跟著朗讀台語句子並即時評分"
+                },
+                {
+                    src: "/images/taiwan-talk-game-word.png",
+                    caption: "臺羅拼音選字題，排列正確的拼音順序"
+                },
+                {
+                    src: "/images/taiwan-talk-game-prompt.png",
+                    caption: "單字即時查詢，顯示漢字、羅馬拼音與詞性解釋"
+                },
+                {
+                    src: "/images/taiwan-talk-friend-battle.png",
+                    caption: "好友對戰模式，即時競技提升學習動力"
+                },
+                {
+                    src: "/images/taiwan-talk-profile.png",
+                    caption: "個人頁面，顯示連勝、學習經驗與成就數據"
+                },
+                {
+                    src: "/images/taiwan-talk-reward.jpg",
+                    caption: "榮獲 2026 聯發科「智在家鄉」競賽潛力先鋒獎頒獎現場"
+                }
+            ],
+            videos: []
+        }
+    },
+    {
+        title: "新竹攻城獅Lioneers",
+        slug: "lioneers-ast",
+        description: "為新竹攻城獅球迷打造的一站式行動服務入口，整合會員、活動、門票與球隊相關資訊。",
+        logo: "/images/lioneers-logo.png",
+        linkText: "查看專案",
+        link: "",
+        descriptions: [
+            "本專案是為新竹攻城獅球迷打造的一站式行動服務入口，整合會員登入、活動頁面、門票與球隊相關資訊，讓球迷可以隨時掌握最新動態。系統透過後端 API 串接既有平台，將原本分散在不同網頁或系統的功能集中到單一 App 中。",
+            "在技術架構上，專案以 Flutter 建置跨平台 App，搭配 Riverpod 做狀態管理、AutoRoute 建立分層式路由與 Deep Link 處理流程，並整合 Firebase Cloud Messaging 推播服務與本地通知，確保重要公告（如賽事資訊、活動通知）能第一時間觸達使用者。",
+            "App 啟動時會依環境設定初始化 API 網域、建立網路層與共用儲存（Shared Preferences），並透過 Deep Link、App Links 與 Router 的整合，支援從外部連結直接導向 App 內特定頁面。整體專案同時導入響應式 UI 設計與螢幕適配，確保在不同裝置尺寸上都有良好的使用體驗。"
+        ],
+        features: [
+            "Flutter 跨平台開發（iOS / Android）",
+            "Riverpod / Hooks 架構的狀態管理與組件設計",
+            "AutoRoute 路由系統與 Deep Link 導頁流程",
+            "Firebase Cloud Messaging 推播與本地通知整合",
+            "Shared Preferences 使用者設定與登入狀態保存",
+            "響應式版面與多裝置螢幕適配（ScreenUtil）"
+        ],
+        achievements: [
+            "為球隊與球迷建立統一的行動服務入口",
+            "整合推播與 Deep Link，提升活動與賽事宣傳成效",
+            "建立可持續擴充的模組化 Flutter 專案架構"
+        ],
+        media: {
+            images: [
+                {
+                    src: "/images/lioneers-home.jpg",
+                    caption: "Lioneers AST 首頁，整合球隊資訊與主要功能入口"
+                },
+                {
+                    src: "/images/lioneers-buy-ticket.jpg",
+                    caption: "購票頁面，提供賽事場次與座位選擇"
+                },
+                {
+                    src: "/images/lioneers-my-ticket.jpg",
+                    caption: "我的票券頁面，集中管理已購買的賽事門票"
+                },
+                {
+                    src: "/images/lioneers-activity.jpg",
+                    caption: "活動列表頁面，顯示球隊相關行銷與球迷活動"
+                },
+                {
+                    src: "/images/lioneers-notification.jpg",
+                    caption: "通知中心，整合推播與系統公告"
+                },
+                {
+                    src: "/images/lioneers-account.jpg",
+                    caption: "會員中心頁面，顯示個人資料與會員等級資訊"
+                }
+            ],
+            videos: []
+        }
+    },
+    {
         // 基本資訊
         title: "Dental Guard 口腔衛教系統",
         slug: "dental-guard",
@@ -503,65 +621,6 @@ const PROJECTS = [
                 {
                     src: "/images/boutik-chat-room.png",
                     caption: "聊天室對話畫面，支援買家與賣家即時溝通"
-                }
-            ],
-            videos: []
-        }
-    },
-    {
-        title: "新竹攻城獅Lioneers",
-        slug: "lioneers-ast",
-        description: "為新竹攻城獅球迷打造的一站式行動服務入口，整合會員、活動、門票與球隊相關資訊。",
-        logo: "/images/lioneers-logo.png",
-        linkText: "查看專案",
-        link: "",
-
-        descriptions: [
-            "本專案是為新竹攻城獅球迷打造的一站式行動服務入口，整合會員登入、活動頁面、門票與球隊相關資訊，讓球迷可以隨時掌握最新動態。系統透過後端 API 串接既有平台，將原本分散在不同網頁或系統的功能集中到單一 App 中。",
-            "在技術架構上，專案以 Flutter 建置跨平台 App，搭配 Riverpod 做狀態管理、AutoRoute 建立分層式路由與 Deep Link 處理流程，並整合 Firebase Cloud Messaging 推播服務與本地通知，確保重要公告（如賽事資訊、活動通知）能第一時間觸達使用者。",
-            "App 啟動時會依環境設定初始化 API 網域、建立網路層與共用儲存（Shared Preferences），並透過 Deep Link、App Links 與 Router 的整合，支援從外部連結直接導向 App 內特定頁面。整體專案同時導入響應式 UI 設計與螢幕適配，確保在不同裝置尺寸上都有良好的使用體驗。"
-        ],
-
-        features: [
-            "Flutter 跨平台開發（iOS / Android）",
-            "Riverpod / Hooks 架構的狀態管理與組件設計",
-            "AutoRoute 路由系統與 Deep Link 導頁流程",
-            "Firebase Cloud Messaging 推播與本地通知整合",
-            "Shared Preferences 使用者設定與登入狀態保存",
-            "響應式版面與多裝置螢幕適配（ScreenUtil）"
-        ],
-
-        achievements: [
-            "為球隊與球迷建立統一的行動服務入口",
-            "整合推播與 Deep Link，提升活動與賽事宣傳成效",
-            "建立可持續擴充的模組化 Flutter 專案架構"
-        ],
-
-        media: {
-            images: [
-                {
-                    src: "/images/lioneers-home.jpg",
-                    caption: "Lioneers AST 首頁，整合球隊資訊與主要功能入口"
-                },
-                {
-                    src: "/images/lioneers-buy-ticket.jpg",
-                    caption: "購票頁面，提供賽事場次與座位選擇"
-                },
-                {
-                    src: "/images/lioneers-my-ticket.jpg",
-                    caption: "我的票券頁面，集中管理已購買的賽事門票"
-                },
-                {
-                    src: "/images/lioneers-activity.jpg",
-                    caption: "活動列表頁面，顯示球隊相關行銷與球迷活動"
-                },
-                {
-                    src: "/images/lioneers-notification.jpg",
-                    caption: "通知中心，整合推播與系統公告"
-                },
-                {
-                    src: "/images/lioneers-account.jpg",
-                    caption: "會員中心頁面，顯示個人資料與會員等級資訊"
                 }
             ],
             videos: []

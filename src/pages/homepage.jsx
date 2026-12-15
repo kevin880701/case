@@ -1,14 +1,16 @@
 import React, { useState, useEffect } from "react";
 import { Helmet } from "react-helmet";
+import { Link } from "react-router-dom";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faArrowRight, faEnvelope, faTrophy } from "@fortawesome/free-solid-svg-icons";
 
 import Logo from "../components/common/logo";
 import Footer from "../components/common/footer";
 import NavBar from "../components/common/navBar";
-import Socials from "../components/homepage/socials";
+import AllProjects from "../components/projects/allProjects";
 
 import INFO from "../data/user";
 import SEO from "../data/seo";
-import Skills from "../components/homepage/skills";
 
 import "./styles/homepage.css";
 
@@ -71,39 +73,58 @@ const Homepage = () => {
 			<div className="page-content">
 				<NavBar active="home" />
 				<div className="content-wrapper">
-					<div className="homepage-logo-container">
-						<div style={logoStyle}>
-							<Logo width={logoSize} link={false} />
-						</div>
-					</div>
-
 					<div className="homepage-container">
 						<div className="homepage-first-area">
 							<div className="homepage-first-area-left-side">
+								<div className="homepage-logo-container">
+									<div style={logoStyle}>
+										<Logo width={logoSize} link={false} />
+									</div>
+								</div>
+
 								<div className="title homepage-title">
 									{INFO.homepage.title}
 								</div>
-								<div className="homepage-services">
-									<p className="services-intro">
-										{INFO.homepage.services.intro}
-									</p>
 
-									<h3 className="services-heading">
-										{INFO.homepage.services.heading}
-									</h3>
-									
-									{INFO.homepage.services.items.map((service, index) => (
-										<div key={index} className="service-item">
-											<h4 className="service-title">{service.title}</h4>
-											<p className="service-description">
-												{service.description}
-											</p>
-										</div>
+								{INFO.homepage.subtitle && (
+									<div className="homepage-role-subtitle">
+										{INFO.homepage.subtitle}
+									</div>
+								)}
+
+								{INFO.homepage.description && (
+									<div className="subtitle homepage-subtitle">
+										{INFO.homepage.description}
+									</div>
+								)}
+
+								<div className="homepage-cta-group">
+									<Link to="/projects" className="homepage-cta-primary">
+										<span>探索作品</span>
+										<FontAwesomeIcon icon={faArrowRight} className="homepage-cta-icon" />
+									</Link>
+									<Link to="/contact" className="homepage-cta-secondary">
+										<FontAwesomeIcon icon={faEnvelope} className="homepage-cta-icon" />
+										<span>聯絡合作</span>
+									</Link>
+								</div>
+
+								<div className="homepage-socials">
+									{INFO.socials.map((social, index) => (
+										<a
+											key={index}
+											href={social.url}
+											target="_blank"
+											rel="noreferrer"
+											title={social.name}
+										>
+											<img
+												src={`${process.env.PUBLIC_URL}/${social.logo.replace(/^\.\.\//, "")}`}
+												alt={social.name}
+												className="homepage-social-icon"
+											/>
+										</a>
 									))}
-
-									<p className="services-closing">
-										{INFO.homepage.services.closing}
-									</p>
 								</div>
 							</div>
 
@@ -111,24 +132,51 @@ const Homepage = () => {
 								<div className="homepage-image-container">
 									<div className="homepage-image-wrapper">
 										<img
-											src="homepage.jpg"
+											src={`${process.env.PUBLIC_URL}/homepage.jpg`}
 											alt="about"
 											className="homepage-image"
 										/>
 									</div>
 								</div>
 
-								<div className="homepage-socials">
-									<Socials />
-								</div>
 							</div>
 						</div>
 
-						<div className="homepage-socials-mobile">
-							<Socials />
-						</div>
+						{INFO.awards && INFO.awards.length > 0 && (
+							<div className="homepage-awards-section">
+								<div className="homepage-awards-header">
+									<FontAwesomeIcon icon={faTrophy} className="homepage-awards-header-icon" />
+									<span className="homepage-awards-header-title">競賽得獎成就</span>
+								</div>
+								<div className="homepage-awards-grid">
+									{INFO.awards.map((award, index) => (
+										<Link key={index} to={award.link} className="homepage-award-card">
+											<div className="homepage-award-badge-wrapper">
+												<span className="homepage-award-year">{award.year}</span>
+												<span className="homepage-award-badge">{award.badge}</span>
+											</div>
+											<div className="homepage-award-content">
+												<div className="homepage-award-title-row">
+													<span className="homepage-award-competition">{award.competition}</span>
+													<span className="homepage-award-name">{award.award}</span>
+												</div>
+												<div className="homepage-award-project">
+													<span>{award.project}</span>
+													<FontAwesomeIcon
+														icon={faArrowRight}
+														className="homepage-award-arrow"
+													/>
+												</div>
+											</div>
+										</Link>
+									))}
+								</div>
+							</div>
+						)}
 
-						<Skills />
+						<div className="homepage-projects">
+							<AllProjects featuredOnly />
+						</div>
 
 						<div className="page-footer">
 							<Footer />

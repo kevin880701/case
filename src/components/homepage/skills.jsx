@@ -7,7 +7,7 @@ const Skills = () => {
 	const SkillIcon = ({ iconSrc, altText, className }) => {
 		return (
 			<img
-				src={iconSrc}
+				src={iconSrc && iconSrc.startsWith("/") ? `${process.env.PUBLIC_URL}${iconSrc}` : iconSrc}
 				alt={altText}
 				className={className}
 				style={{

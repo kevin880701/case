@@ -34,8 +34,29 @@ const INFO = {
 		},
 	],
 
+	awards: [
+		{
+			year: "2026",
+			badge: "TOP PRIZE",
+			competition: "聯發科技「智在家鄉」數位創新競賽",
+			award: "潛力先鋒獎",
+			project: "母語也會通",
+			link: "/project/taiwan-talk",
+		},
+		{
+			year: "2022",
+			badge: "1ST PRIZE",
+			competition: "聯發科技「智在家鄉」數位創新競賽",
+			award: "首獎",
+			project: "Dental Guard 口腔衛教系統",
+			link: "/project/dental-guard",
+		},
+	],
+
 	homepage: {
-		title: "全端工程師，專精 APP 、 Go 後端與AI技術。",
+		title: "全端工程師",
+		subtitle: "Full-Stack Software Engineer",
+		description: "行動應用、Web 系統、系統架構、雲端基礎架構與 AI 應用整合。",
 		services: {
 			intro: "我是一位全端工程師，提供從概念發想、App/後端開發、到部署上架的解決方案。我熱衷於與客戶緊密合作，確保最終產品穩定可靠，並滿足需求。",
 			heading: "我能為您做什麼：",

@@ -55,7 +55,7 @@ const ProjectDetail = () => {
 
                         <div className="project-detail-header">
                             <div className="project-detail-logo-large">
-                                <img src={project.logo} alt={project.title} />
+                                <img src={project.logo && project.logo.startsWith("/") ? `${process.env.PUBLIC_URL}${project.logo}` : project.logo} alt={project.title} />
                             </div>
                             <div className="project-detail-title-section">
                                 <h1 className="project-detail-title">{project.title}</h1>
@@ -125,7 +125,8 @@ const ProjectDetail = () => {
                                                 <div className="images-grid">
                                                     {project.media.images.map((image, index) => {
                                                         // 支援舊格式(字串)和新格式(物件)
-                                                        const imageSrc = typeof image === 'string' ? image : image.src;
+                                                        const rawImageSrc = typeof image === 'string' ? image : image.src;
+                                                        const imageSrc = rawImageSrc && rawImageSrc.startsWith("/") ? `${process.env.PUBLIC_URL}${rawImageSrc}` : rawImageSrc;
                                                         const imageCaption = typeof image === 'object' ? image.caption : null;
                                                         const altText = imageCaption || `${project.title} 截圖 ${index + 1}`;
 

@@ -6,10 +6,11 @@ import PROJECTS from "../../data/projects";
 
 import "./styles/allProjects.css";
 
-const AllProjects = () => {
+const AllProjects = ({ featuredOnly = false }) => {
+	const displayedProjects = featuredOnly ? PROJECTS.slice(0, 3) : PROJECTS;
 	return (
 		<div className="all-projects-container">
-			{PROJECTS.map((project, index) => (
+			{displayedProjects.map((project, index) => (
 				<div className="all-projects-project" key={index}>
 					<ProjectItem
 						logo={project.logo}

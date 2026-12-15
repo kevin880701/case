@@ -38,28 +38,12 @@ const Projects = () => {
 						</div>
 					</div>
 					<div className="projects-container">
-						<div className="projects-main">
-							<div className="projects-right-side">
-								<div className="title projects-title">
-									用程式構築想法，用技術解決問題。
-								</div>
+						<div className="title projects-title">
+							專案作品與技術實踐
+						</div>
 
-								<div className="subtitle projects-subtitle">
-									在過去的幾年中，我投入了多個專案，從 IoT 應用、AI 影像辨識到企業級系統。每一個專案都代表著一次技術挑戰與成長。這裡不僅僅是成果的展示，更是我解決問題的思路與經驗累積。
-								</div>
-							</div>
-
-							<div className="projects-left-side">
-								<div className="projects-image-container">
-									<div className="projects-image-wrapper">
-										<img
-											src="projects.jpg"
-											alt="projects"
-											className="projects-image"
-										/>
-									</div>
-								</div>
-							</div>
+						<div className="subtitle projects-subtitle">
+							涵蓋行動應用、企業系統、IoT 裝置整合及 AI 影像辨識等領域，透過實際專案展示系統架構設計、技術實作、跨系統整合與產品交付成果。
 						</div>
 
 						<div className="projects-list">
