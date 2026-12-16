@@ -105,7 +105,7 @@ const Homepage = () => {
 									</Link>
 									<Link to="/contact" className="homepage-cta-secondary">
 										<FontAwesomeIcon icon={faEnvelope} className="homepage-cta-icon" />
-										<span>聯絡合作</span>
+										<span>與我聯繫</span>
 									</Link>
 								</div>
 
